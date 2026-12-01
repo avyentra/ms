@@ -29,6 +29,22 @@
 
 window.BLOG_POSTS = [
     {
+        slug: "mobile-app-ui-ux-design-cost-india-2027",
+        title: "Mobile App UI/UX Design Cost in India 2027: Complete Pricing Guide",
+        excerpt: "Before hiring a UI/UX designer in India for 2027, understand the cost of research, mobile screens, Figma prototypes, testing and developer handoff.",
+        metaDescription: "Mobile app UI/UX design cost in India 2027: realistic planning ranges, freelancer vs agency comparisons, Figma deliverables and MVP budgeting guidance.",
+        keywords: ["mobile app UI UX design cost in India 2027", "UI UX design cost India", "mobile app redesign cost", "hire mobile app designer India", "Figma mobile app design cost"],
+        category: "Mobile App Design",
+        tags: ["Mobile Apps", "UI/UX", "India", "2027", "Pricing"],
+        date: "2026-12-01",
+        cover: "assets/images/blog/mobile-app-ui-ux-design-cost-india-2027.png",
+        coverAlt: "Mobile App UI/UX Design Cost in India 2027 — Mangat Singh UI/UX Designer",
+        url: "mobile-app-ui-ux-design-cost-india-2027.html",
+        author: "Mangat Singh",
+        content: "<p>Complete research-backed pricing guide covering mobile app UI/UX design cost, per-screen pricing, freelancer vs agency, Figma handoff, redesign and ROI. <a href='mobile-app-ui-ux-design-cost-india-2027.html'>Read the complete article</a>.</p>"
+    },
+
+    {
         slug: "website-development-cost-india-2027",
         title: "Website Development Cost in India 2027: Pricing & ROI Guide",
         excerpt: "Planning a business website in 2027? Compare realistic Indian web design budgets, hidden costs, AI builders, agencies and the features worth paying for.",
