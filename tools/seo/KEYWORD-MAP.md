@@ -26,6 +26,8 @@ These are planned search-intent clusters, **not verified monthly search volumes*
 
 | linkedin-marketing-for-b2b-businesses.html | LinkedIn marketing for B2B businesses | LinkedIn company page management, branded posts, 30-day calendar, engagement and B2B enquiries |
 
+| ai-for-small-business-productivity-2027.html | AI for small businesses | AI productivity, business workflows, customer support, marketing, dashboards and 30-day adoption plan |
+
 ## Publishing checks
 - Keep one primary search intent per indexable page. Link educational guides to the relevant service and authentic project.
 - Add new static blog pages to the blog index, blog data and sitemap; retain static links when enhancing with JavaScript.
